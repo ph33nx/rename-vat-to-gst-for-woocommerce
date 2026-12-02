@@ -25,5 +25,10 @@
 		"playwright-core": "1.65.1",
 		"prettier": "npm:wp-prettier@3.0.3"
 	},
+	"overrides": {
+		"copy-webpack-plugin": {
+			"serialize-javascript": "^7.1.4"
+		}
+	},
 	"version": "2.1.0"
 }
