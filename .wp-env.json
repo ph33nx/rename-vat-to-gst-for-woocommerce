@@ -5,6 +5,9 @@
 		"https://downloads.wordpress.org/plugin/plugin-check.zip",
 		"."
 	],
+	"mappings": {
+		"wp-content/mu-plugins/wc-no-setup-wizard.php": "./tests/wc-no-setup-wizard.php"
+	},
 	"config": {
 		"WP_DEBUG": true,
 		"WP_DEBUG_LOG": true,
